@@ -26,8 +26,8 @@ def load_script(module_name: str, filename: str):
 # --- Nagłówek i powitanie ---
 col_img, col_title = st.columns([1, 4], vertical_alignment="center")
 with col_img:
-    if os.path.exists("olek.png"):
-        st.image("olek.png", width=160)
+    if os.path.exists("olek.jpg"):
+        st.image("olek.jpg", width=160)
     else:
         st.markdown("## 🤖🔍")
 
